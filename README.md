@@ -10,3 +10,8 @@ Space Explorer adalah website edukasi untuk anak - anak yang dirancang untuk men
 
 ## Teknologi
 HTML, JS, dan CSS
+
+## Nama Kelompok
+Ni Ketut Midia Pertiwi (250040090)
+Ni Nyoman Ayu Intan Putri Mahadewi (250040098)
+Dewa Ayu Indah Trisna Dewi (250040104)
